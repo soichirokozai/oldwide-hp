@@ -12,13 +12,13 @@
 <meta property="og:url" content="https://www.oldwide.jp/">
 <meta property="og:locale" content="ja_JP">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
 <style>
 /* Layout: 白と空色の帯を交互に。相談ボタン（橙）と電話番号を各所にくり返し、スマホは下部固定バー */
 :root{
-  --white:#ffffff; --sky:#eaf6ee; --sky2:#d2ebda; --blue:#078d3b; --blue-d:#05692c;
-  --navy:#16362a; --text:#2b3445; --sub:#5d6778; --line:#dbe3ec;
-  --orange:#ef7d1a; --orange-d:#d96b0c; --yellow:#fff4d6; --green:#06c755;
+  --white:#ffffff; --sky:#ece6da; --sky2:#d9cfbd; --blue:#141311; --blue-d:#000000;
+  --navy:#141311; --text:#2b3445; --sub:#5d6778; --line:#dbe3ec;
+  --orange:#8a6f3a; --orange-d:#7a6535; --yellow:#fff4d6; --green:#06c755;
   --f-head:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;
   --f-body:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
   color-scheme:light;
@@ -431,7 +431,7 @@ footer .cp{grid-column:1/-1;font-size:12px;opacity:.7;border-top:1px solid rgba(
 .ltabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 20px}
 .ltabs button{font:inherit;font-weight:700;font-size:14px;border:2px solid var(--sky2);background:#fff;color:var(--navy);border-radius:999px;padding:7px 16px;cursor:pointer}
 .ltabs button.on{background:var(--navy);border-color:var(--navy);color:#fff}
-.lc.msk .lph{background:linear-gradient(135deg,#16362a,#078d3b)}
+.lc.msk .lph{background:linear-gradient(135deg,#141311,#141311)}
 .lph .noimg.lock{color:#fff;font-weight:700;font-size:14px;text-align:center;line-height:1.7}
 .lbtn{font-size:15px;padding:12px 18px}
 .modal{position:fixed;inset:0;background:rgba(15,25,40,.55);z-index:100;display:grid;place-items:center;padding:16px}
@@ -450,7 +450,7 @@ footer .cp{grid-column:1/-1;font-size:12px;opacity:.7;border-top:1px solid rgba(
 .pcnt{position:absolute;right:10px;bottom:10px;background:rgba(22,54,42,.78);color:#fff;font-size:12px;border-radius:6px;padding:2px 8px}
 .rtags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}.rtags span{font-size:12px;background:#fff4e8;color:#b85a00;border-radius:999px;padding:2px 10px}
 .btn-ghost{background:#fff;color:var(--navy);border:2px solid var(--sky2)}
-.chintai-hero{background:linear-gradient(135deg,#fff4e8,#eaf6ee);padding:40px 0 28px}
+.chintai-hero{background:linear-gradient(135deg,#fff4e8,#ece6da);padding:40px 0 28px}
 .chintai-hero h1{font-size:clamp(26px,4.5vw,40px);margin:6px 0 10px;line-height:1.35}
 .chintai-hero p{margin:0 0 16px;color:var(--sub)}
 .cpts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
@@ -496,6 +496,126 @@ footer .cp{grid-column:1/-1;font-size:12px;opacity:.7;border-top:1px solid rgba(
 .wk .wk-a{display:inline-block!important;width:auto!important}
 @media(max-width:640px){.wks{grid-template-columns:1fr 1fr;gap:8px}.wk{padding:10px 12px}.wk b{font-size:14px}.wk p{font-size:12.5px}}
 .wk{display:flex;flex-direction:column;align-items:flex-start}.wk b,.wk p{width:100%}
+
+/* ===== Theme F（ホテルライク）2026/12 ===== */
+:root{
+  --white:#f7f4ee; --sky:#ece6da; --sky2:#d9cfbd; --blue:#141311; --blue-d:#000000;
+  --navy:#141311; --text:#2a2723; --sub:#5c564c; --line:#d8d0c2;
+  --orange:#8a6f3a; --orange-d:#7a6535; --yellow:#efe6d2; --green:#06c755;
+  --gold:#cdb88a; --ink:#141311; --paper:#f5f1ea;
+  --f-head:"IBM Plex Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  --f-body:"IBM Plex Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  --f-en:"Cormorant Garamond","Times New Roman",serif;
+}
+body{letter-spacing:.04em;margin:0}
+h1,h2,h3{font-weight:500;letter-spacing:.08em}
+a{color:var(--orange-d)}
+.btn,.w,.r,.ri,.panel,.plan,.flow li,.staff,.photo,.fbox,.formula,.faq details,.qf,.lc,.wk,.by,.tool,.l2c,.l2t,.post,.article,.vc,.sbwrap,
+.promise div,.news,.mbox,input,select,textarea,.chips label,.tabs button,.ltabs button,.anshin span,.arealinks a,.typelinks a,.typelinks em,
+.speed,.need div,.timeline div,.cpts div,.cflow li,.shopbox,.brc,.cot,.access,.access .mapbox,.hero-photo img,.lt,.ly,.rtags span,.pcnt,
+.hero .tag,.lp-hero .tag,.mbar a,.steps span,.wk-a,.pc,.todo,.thanks .no,.shigyo,.stats>div,.statgrid>div,.sq button,.cband .kw span,
+.panel .towns span,.staff .info span,.fbox .free span,.formside .tbox,nav.gn a,.f .rq{border-radius:0}
+.w,.panel,.plan,.staff,.fbox,.faq details,.typelinks a,.post,.vc,.sbwrap,.promise div,.news,.brc,.need div,.formside .tbox,.wk,.by,.arealinks a{border-width:1px;border-color:var(--line)}
+.lc,.qf,.tool,.l2c{box-shadow:none;border:1px solid var(--line)}
+/* 見出し */
+.ttl{gap:12px;margin-bottom:48px}
+.ttl .en{font-family:var(--f-en);font-style:italic;font-weight:400;font-size:22px;letter-spacing:.06em;color:var(--orange-d);text-transform:none}
+.ttl h2{font-weight:400;letter-spacing:.12em;font-size:clamp(24px,3.2vw,36px)}
+.ttl h2 .mk{background:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+/* ボタン */
+.btn{font-weight:500;letter-spacing:.14em;padding:17px 34px;font-size:15px}
+.btn-o{background:var(--ink);color:var(--paper);box-shadow:none}
+.btn-o:hover{box-shadow:none;background:#2c2924}
+.btn-b{background:var(--ink);color:var(--paper);box-shadow:none}
+.btn-line{background:var(--green);color:#fff;box-shadow:none}
+.btn-w,.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+/* ヘッダー */
+header{background:var(--ink);box-shadow:none}
+body::before{background:var(--ink)}
+.logo b{color:var(--paper);font-weight:500;letter-spacing:.1em}
+.logo b span{color:var(--gold)}
+.logo small{color:#bdb5a6}
+header .wrap{max-width:1240px}
+nav.gn a{color:#ddd6c9;font-weight:400;letter-spacing:.04em;padding:8px 7px}
+header .btn{padding:12px 20px;font-size:14px;white-space:nowrap}
+nav.gn a:hover{background:transparent;color:var(--gold)}
+.htel b{font-family:var(--f-en);font-weight:500;font-size:27px;color:var(--paper);letter-spacing:.06em}
+.htel b::before{content:""}
+.htel small{color:#bdb5a6}
+header .btn-o{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+header .btn-o:hover{background:var(--gold);color:var(--ink)}
+@media (max-width:600px){.htel b{font-size:20px}}
+/* 帯 */
+.cband{background:var(--ink);color:var(--paper)}
+.cband .tel{font-family:var(--f-en);font-weight:500;letter-spacing:.06em}
+.cband .btn-o,.cband .btn-b{background:var(--paper);color:var(--ink)}
+.cband .kw span{border-color:rgba(205,184,138,.6);background:transparent;font-weight:400;color:var(--paper)}
+/* 下層ページの見出し帯 */
+.lp-hero,.chintai-hero,.hero{background:var(--sky)}
+.hero .tag,.lp-hero .tag{background:var(--ink);font-weight:400;letter-spacing:.12em}
+.hero h1,.lp-hero h1{font-weight:400}
+.hero h1 .b,.lp-hero h1 .b{color:var(--orange-d)}
+.anshin span{border:1px solid var(--line);font-weight:500}
+.anshin span::before{background:var(--orange)}
+/* 物件カード */
+.lt{background:var(--ink);font-weight:400;letter-spacing:.1em}
+.lpr b{font-family:var(--f-en);font-weight:500;font-size:1.25em;letter-spacing:.02em}
+.lph{background:var(--sky)}
+.lc.msk .lph{background:linear-gradient(135deg,#141311,#3a352d)}
+.rtags span{background:var(--white);color:var(--sub);border:1px solid var(--line)}
+.pcnt{background:rgba(20,19,17,.78)}
+.ltabs button{border:1px solid var(--ink);font-weight:500}
+.tabs button{border:1px solid var(--ink)}
+.wk-a{background:var(--ink);color:var(--paper);font-weight:400;letter-spacing:.1em}
+.l2c{border-top:1px solid var(--ink)}
+.l2c.r{border-top-color:var(--ink)}
+.l2t,.l2c.r .l2t{background:var(--ink);font-weight:400;letter-spacing:.1em}
+.l2more{color:var(--orange-d)}
+.shopbox{background:var(--sky);border:1px solid var(--line)}
+.owwc{background:var(--ink);color:var(--paper);border-bottom:1px solid var(--gold)}
+.owwc button{color:#bdb5a6}
+.owwc b,.owwc small,.owwc span{color:inherit}
+/* フォーム */
+input,select,textarea{border:1px solid #8f887b;background:#fff}
+.chips label{border:1px solid #8f887b;background:#fff}
+.chips input:checked+label{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.steps span.on{background:var(--ink)}
+.f .rq{background:var(--orange-d)}
+.faq summary::before{background:var(--ink)}
+.faq .a::before{background:var(--orange)}
+.flow li::before,.cflow li:before{background:var(--ink)}
+.staff .q{border-left:1px solid var(--gold)}
+.r .no,.timeline .d{font-weight:500;letter-spacing:.1em}
+@media (max-width:600px){.ttl h2{letter-spacing:.05em;font-size:22px}.ttl{margin-bottom:32px}}
+/* 固定ボタン */
+.float a{box-shadow:0 6px 16px rgba(0,0,0,.25);font-weight:500}
+.float .s{background:var(--ink);border:1px solid var(--gold);color:var(--gold)}
+.mbar{background:var(--ink);box-shadow:none;gap:6px}
+.mbar a{font-weight:500;letter-spacing:.08em}
+.mbar .t{background:transparent;border:1px solid #6b655b;color:var(--paper)}
+.mbar .s{background:var(--paper);color:var(--ink)}
+footer b{font-weight:500;letter-spacing:.1em}
+footer{color:#ddd6c9}
+footer a{color:#ddd6c9}
+
+/* ===== トップの最初の画面（F案） ===== */
+.fh{background:var(--ink);color:var(--paper);display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr)}
+.fh-l{box-sizing:border-box;min-height:min(760px,calc(100vh - 76px));display:flex;flex-direction:column;justify-content:center;gap:24px;padding:56px clamp(20px,5vw,64px)}
+.fh-en{font-family:var(--f-en);font-style:italic;font-size:22px;letter-spacing:.08em;color:var(--gold)}
+.fh h1{color:var(--paper);font-weight:300;font-size:clamp(26px,3.1vw,44px);line-height:1.6;letter-spacing:.1em;margin:0}
+.fh-lead{font-size:15px;line-height:2;letter-spacing:.06em;color:#ddd6c9;margin:0}
+.fh-nav{display:flex;flex-direction:column;border-top:1px solid #55504a}
+.fh-nav a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px;border-bottom:1px solid #55504a;color:var(--paper);text-decoration:none}
+.fh-nav a>span:first-child{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.fh-nav b{font-size:23px;font-weight:400;letter-spacing:.14em}
+.fh-nav small{font-size:13px;color:var(--gold);letter-spacing:.06em}
+.fh-nav i{font-family:var(--f-en);font-style:normal;font-size:26px;color:var(--gold);transition:transform .2s}
+.fh-nav a:hover i{transform:translateX(6px)}
+.fh-nav a:hover b{color:var(--gold)}
+.fh-meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12px;letter-spacing:.08em;color:#bdb5a6}
+.fh-r{position:relative;min-height:440px;overflow:hidden;background:#2a2723}
+.fh-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+@media (max-width:900px){.fh{grid-template-columns:minmax(0,1fr)}.fh-l{min-height:0;padding:36px 20px 40px;gap:20px}.fh-r{min-height:clamp(240px,42vw,400px);order:-1}.fh-nav a{min-height:68px}.fh-nav b{font-size:20px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "株式会社OLD wide", "alternateName": ["OLD wide", "福岡不動産wide", "福岡不動産ワイド"], "url": "https://www.oldwide.jp/", "telephone": "+81-92-791-4516", "faxNumber": "+81-92-791-4517", "address": {"@type": "PostalAddress", "postalCode": "810-0011", "addressRegion": "福岡県", "addressLocality": "福岡市中央区", "streetAddress": "高砂1丁目1-25 ニューガイアオフィス天神", "addressCountry": "JP"}, "geo": {"@type": "GeoCoordinates", "latitude": 33.581964, "longitude": 130.4056}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:00", "closes": "18:00"}], "areaServed": [{"@type": "City", "name": "福岡市"}], "founder": {"@type": "Person", "name": "古財 宗一郎"}, "sameAs": ["https://www.instagram.com/oldwide.inc/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "査定をお願いしたら、必ず売らないといけませんか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ、売らなくても大丈夫です。査定は無料で、結果を見てお断りいただいても費用はかかりません。"}}, {"@type": "Question", "name": "しつこく営業の電話がかかってきませんか？", "acceptedAnswer": {"@type": "Answer", "text": "ご希望しない連絡はいたしません。「メールのみ」を選んでいただければ、結果はメールだけでお送りします。"}}, {"@type": "Question", "name": "本当に1〜3日で結果が出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "机上査定（資料による査定）なら、最短1日、遅くとも3営業日以内にお知らせします。お部屋や建物を実際に見る訪問査定をご希望の場合は、日程を調整してから結果をお伝えします。"}}, {"@type": "Question", "name": "近所や入居者に知られずに売れますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。広告を出さずに、購入を希望している方や不動産会社にだけご紹介する方法があります。"}}, {"@type": "Question", "name": "住みながら売ることはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。内覧の日時はご都合に合わせて調整します。住み替えの場合は、引越しと引渡しの時期を合わせて計画します。"}}, {"@type": "Question", "name": "相続の手続きが終わっていなくても相談できますか？", "acceptedAnswer": {"@type": "Answer", "text": "ご相談いただけます。売るためには相続登記（名義の変更）が必要です。2024年4月から相続登記は義務になりました。司法書士と連携して、手続きの順番からご案内します。"}}]}</script>
@@ -511,29 +631,19 @@ footer .cp{grid-column:1/-1;font-size:12px;opacity:.7;border-top:1px solid rgba(
 </header>
 <main id="top">
 
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="tag">福岡市の不動産売却・無料査定</span>
-      <h1>家や土地の売却、<br><span class="b">まずは気軽に</span><br>相談してください。</h1>
-      <p class="lead">「いくらで売れるか知りたいだけ」でも大丈夫です。福岡市中央区の「福岡不動産wide（株式会社OLD wide）」が、査定から引渡しまで、担当者が丁寧にお手伝いします。<b>最短1日で査定結果</b>をお知らせします。</p>
-      <div class="anshin"><span>査定無料</span><span>最短1日で結果</span><span>しつこい営業なし</span><span>秘密厳守</span></div>
-      <div class="acts">
-        <a class="btn btn-o" href="#satei-sec">無料で査定してもらう</a>
-        <a class="btn btn-line" href="https://line.me/R/ti/p/@927bbokx" target="_blank" rel="noopener">LINEで相談</a>
-      </div>
-    </div>
-    <div class="hero-ill hero-photo"><img src="img/hero.jpg" alt="福岡市の住宅街のイメージ" width="799" height="449" fetchpriority="high"></div>
+<section class="fh">
+  <div class="fh-l">
+    <span class="fh-en">Fukuoka Residence</span>
+    <h1>売る。買う。借りる。<br>福岡の住まいを、<br>ひとつの窓口で。</h1>
+    <p class="fh-lead">ご用件をお選びください。担当者が直接お返事します。</p>
+    <nav class="fh-nav" aria-label="ご用件">
+      <a href="#satei-sec"><span><b>売りたい</b><small>うちはいくら？ 無料査定・最短1日</small></span><i aria-hidden="true">→</i></a>
+      <a href="bukken.html"><span><b>買いたい</b><small>販売中の物件を写真で見る</small></span><i aria-hidden="true">→</i></a>
+      <a href="chintai.html"><span><b>借りたい</b><small>募集中のお部屋を写真で見る</small></span><i aria-hidden="true">→</i></a>
+    </nav>
+    <div class="fh-meta"><span>査定無料</span><span>しつこい営業なし</span><span>秘密厳守</span><span>福岡県知事（1）第020038号</span></div>
   </div>
-</section>
-<section class="sec sky" id="line2">
-  <div class="wrap">
-    <div class="ttl"><span class="en">LINE</span><h2>LINEは<span class="mk">ご用件で2つ</span>に分かれています</h2><p>売る・買うのご相談と、お部屋探しは担当が違うため、LINEを分けています。ご用件に合うほうを追加してください。</p></div>
-    <div class="line2">
-      <div class="l2c"><span class="l2t">売買</span><h3>家・土地・マンションを<br>売りたい・買いたい方</h3><p>売却の査定、投資用マンション、購入のご相談はこちら。</p><a class="btn btn-line" href="https://line.me/R/ti/p/@927bbokx" target="_blank" rel="noopener">売買のLINEを追加</a><small>OLD wide 不動産売買｜福岡</small></div>
-      <div class="l2c r"><span class="l2t">賃貸</span><h3>お部屋を<br>借りたい方</h3><p>福岡市内の賃貸物件探し、空室確認・内見のご予約はこちら。</p><a class="btn btn-line" href="https://line.me/R/ti/p/@353pqrxu" target="_blank" rel="noopener">賃貸のLINEを追加</a><a class="l2more" href="chintai.html">募集中の賃貸物件を見る →</a><small>福岡不動産wide（賃貸）</small></div>
-    </div>
-  </div>
+  <div class="fh-r"><img src="img/hero-f.jpg" alt="夕景の見えるリビングのイメージ" width="1920" height="1080" fetchpriority="high"></div>
 </section>
 <section class="sec" id="listings-sec" hidden>
   <div class="wrap">
@@ -556,7 +666,32 @@ footer .cp{grid-column:1/-1;font-size:12px;opacity:.7;border-top:1px solid rgba(
     <div class="sbwrap" id="souba"></div>
     <p class="note" id="souba-period"></p>
     <div style="text-align:center;margin-top:20px"><a class="btn btn-o" href="#satei-sec">わが家の価格を調べる（無料）</a></div>
-    <p class="note" style="text-align:center;margin-top:12px">📩 <a href="https://line.me/R/ti/p/@927bbokx" target="_blank" rel="noopener">売買のLINEに友だち追加</a>すると、この相場表をいつでも見られるページと、更新のお知らせをお届けします。</p>
+    <p class="note" style="text-align:center;margin-top:12px">📩 <a href="https://line.me/R/ti/p/@589mlcuy" target="_blank" rel="noopener">売買のLINEに友だち追加</a>すると、この相場表をいつでも見られるページと、更新のお知らせをお届けします。</p>
+  </div>
+</section>
+<section class="sec" id="worry">
+  <div class="wrap">
+    <div class="ttl"><span class="en">WORRY</span><h2>こんな<span class="mk">お悩み</span>はありませんか？</h2><p>不動産の売却には、ご家庭ごとの事情があります。どんなご相談でも、まずはお話を聞かせてください。</p></div>
+    <div class="worry">
+      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#ece6da"/><path d="M14 30 L28 18 L42 30 M18 28 V40 H38 V28" fill="none" stroke="#141311" stroke-width="3" stroke-linejoin="round"/><path d="M24 40 V32 H32 V40" fill="none" stroke="#8a6f3a" stroke-width="3"/></svg><div><b>住み替えたい</b><span>売るのと買うのを同時に進めたい</span></div></a>
+      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#ece6da"/><rect x="17" y="14" width="22" height="28" rx="2" fill="none" stroke="#141311" stroke-width="3"/><path d="M22 22 H34 M22 28 H34 M22 34 H29" stroke="#8a6f3a" stroke-width="3"/></svg><div><b>相続した家がある</b><span>手続きの順番が分からない</span></div></a>
+      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#ece6da"/><path d="M14 30 L28 18 L42 30 M18 28 V40 H38 V28" fill="none" stroke="#141311" stroke-width="3" stroke-linejoin="round"/><path d="M23 30 L33 38 M33 30 L23 38" stroke="#8a6f3a" stroke-width="3"/></svg><div><b>空き家になっている</b><span>管理が大変、遠方に住んでいる</span></div></a>
+      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#ece6da"/><circle cx="28" cy="28" r="12" fill="none" stroke="#141311" stroke-width="3"/><path d="M28 21 V28 L33 31" stroke="#8a6f3a" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><b>早めに現金化したい</b><span>時期が決まっている、急いでいる</span></div></a>
+      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#ece6da"/><rect x="14" y="20" width="28" height="18" rx="3" fill="none" stroke="#141311" stroke-width="3"/><circle cx="28" cy="29" r="4" fill="#8a6f3a"/></svg><div><b>ローンが残っている</b><span>売って完済できるか不安</span></div></a>
+      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#ece6da"/><rect x="18" y="14" width="20" height="28" rx="2" fill="none" stroke="#141311" stroke-width="3"/><g fill="#8a6f3a"><rect x="22" y="19" width="5" height="5"/><rect x="30" y="19" width="5" height="5"/><rect x="22" y="27" width="5" height="5"/><rect x="30" y="27" width="5" height="5"/></g></svg><div><b>投資用マンションを売りたい</b><span>入居者がいるまま売りたい</span></div></a>
+      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#ece6da"/><path d="M15 38 H41 M18 38 V24 L28 16 L38 24 V38" fill="none" stroke="#141311" stroke-width="3" stroke-linejoin="round"/><path d="M22 32 L34 26" stroke="#8a6f3a" stroke-width="3"/></svg><div><b>古い家・再建築が難しい土地</b><span>他社に断られた物件も</span></div></a>
+      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#ece6da"/><circle cx="22" cy="24" r="5" fill="none" stroke="#141311" stroke-width="3"/><circle cx="34" cy="24" r="5" fill="none" stroke="#141311" stroke-width="3"/><path d="M14 40 Q22 30 28 36 Q34 30 42 40" fill="none" stroke="#8a6f3a" stroke-width="3"/></svg><div><b>離婚・共有名義の整理</b><span>持ち分の分け方を相談したい</span></div></a>
+      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#ece6da"/><circle cx="25" cy="25" r="9" fill="none" stroke="#141311" stroke-width="3"/><path d="M32 32 L41 41" stroke="#8a6f3a" stroke-width="4" stroke-linecap="round"/></svg><div><b>今の価格だけ知りたい</b><span>売るかどうかはまだ決めていない</span></div></a>
+    </div>
+  </div>
+</section>
+<section class="sec sky" id="line2">
+  <div class="wrap">
+    <div class="ttl"><span class="en">LINE</span><h2>LINEは<span class="mk">ご用件で2つ</span>に分かれています</h2><p>売る・買うのご相談と、お部屋探しは担当が違うため、LINEを分けています。ご用件に合うほうを追加してください。</p></div>
+    <div class="line2">
+      <div class="l2c"><span class="l2t">売買</span><h3>家・土地・マンションを<br>売りたい・買いたい方</h3><p>売却の査定、投資用マンション、購入のご相談はこちら。</p><a class="btn btn-line" href="https://line.me/R/ti/p/@589mlcuy" target="_blank" rel="noopener">売買のLINEを追加</a><small>福岡不動産wide｜売買・売却査定</small></div>
+      <div class="l2c r"><span class="l2t">賃貸</span><h3>お部屋を<br>借りたい方</h3><p>福岡市内の賃貸物件探し、空室確認・内見のご予約はこちら。</p><a class="btn btn-line" href="https://line.me/R/ti/p/@353pqrxu" target="_blank" rel="noopener">賃貸のLINEを追加</a><a class="l2more" href="chintai.html">募集中の賃貸物件を見る →</a><small>福岡不動産wide（賃貸）</small></div>
+    </div>
   </div>
 </section>
 <section class="sec" id="types">
@@ -670,22 +805,6 @@ footer .cp{grid-column:1/-1;font-size:12px;opacity:.7;border-top:1px solid rgba(
     <p class="note" style="text-align:center">※買取の場合、価格は仲介より低くなることが一般的です。複数の買取会社の条件を比べてご提案します。</p>
   </div>
 </section>
-<section class="sec" id="worry">
-  <div class="wrap">
-    <div class="ttl"><span class="en">WORRY</span><h2>こんな<span class="mk">お悩み</span>はありませんか？</h2><p>不動産の売却には、ご家庭ごとの事情があります。どんなご相談でも、まずはお話を聞かせてください。</p></div>
-    <div class="worry">
-      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#eaf6ee"/><path d="M14 30 L28 18 L42 30 M18 28 V40 H38 V28" fill="none" stroke="#078d3b" stroke-width="3" stroke-linejoin="round"/><path d="M24 40 V32 H32 V40" fill="none" stroke="#ef7d1a" stroke-width="3"/></svg><div><b>住み替えたい</b><span>売るのと買うのを同時に進めたい</span></div></a>
-      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#eaf6ee"/><rect x="17" y="14" width="22" height="28" rx="2" fill="none" stroke="#078d3b" stroke-width="3"/><path d="M22 22 H34 M22 28 H34 M22 34 H29" stroke="#ef7d1a" stroke-width="3"/></svg><div><b>相続した家がある</b><span>手続きの順番が分からない</span></div></a>
-      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#eaf6ee"/><path d="M14 30 L28 18 L42 30 M18 28 V40 H38 V28" fill="none" stroke="#078d3b" stroke-width="3" stroke-linejoin="round"/><path d="M23 30 L33 38 M33 30 L23 38" stroke="#ef7d1a" stroke-width="3"/></svg><div><b>空き家になっている</b><span>管理が大変、遠方に住んでいる</span></div></a>
-      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#eaf6ee"/><circle cx="28" cy="28" r="12" fill="none" stroke="#078d3b" stroke-width="3"/><path d="M28 21 V28 L33 31" stroke="#ef7d1a" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><b>早めに現金化したい</b><span>時期が決まっている、急いでいる</span></div></a>
-      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#eaf6ee"/><rect x="14" y="20" width="28" height="18" rx="3" fill="none" stroke="#078d3b" stroke-width="3"/><circle cx="28" cy="29" r="4" fill="#ef7d1a"/></svg><div><b>ローンが残っている</b><span>売って完済できるか不安</span></div></a>
-      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#eaf6ee"/><rect x="18" y="14" width="20" height="28" rx="2" fill="none" stroke="#078d3b" stroke-width="3"/><g fill="#ef7d1a"><rect x="22" y="19" width="5" height="5"/><rect x="30" y="19" width="5" height="5"/><rect x="22" y="27" width="5" height="5"/><rect x="30" y="27" width="5" height="5"/></g></svg><div><b>投資用マンションを売りたい</b><span>入居者がいるまま売りたい</span></div></a>
-      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#eaf6ee"/><path d="M15 38 H41 M18 38 V24 L28 16 L38 24 V38" fill="none" stroke="#078d3b" stroke-width="3" stroke-linejoin="round"/><path d="M22 32 L34 26" stroke="#ef7d1a" stroke-width="3"/></svg><div><b>古い家・再建築が難しい土地</b><span>他社に断られた物件も</span></div></a>
-      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#eaf6ee"/><circle cx="22" cy="24" r="5" fill="none" stroke="#078d3b" stroke-width="3"/><circle cx="34" cy="24" r="5" fill="none" stroke="#078d3b" stroke-width="3"/><path d="M14 40 Q22 30 28 36 Q34 30 42 40" fill="none" stroke="#ef7d1a" stroke-width="3"/></svg><div><b>離婚・共有名義の整理</b><span>持ち分の分け方を相談したい</span></div></a>
-      <a class="w" href="#satei-sec"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#eaf6ee"/><circle cx="25" cy="25" r="9" fill="none" stroke="#078d3b" stroke-width="3"/><path d="M32 32 L41 41" stroke="#ef7d1a" stroke-width="4" stroke-linecap="round"/></svg><div><b>今の価格だけ知りたい</b><span>売るかどうかはまだ決めていない</span></div></a>
-    </div>
-  </div>
-</section>
 <section class="sec sky" id="tools">
   <div class="wrap">
     <div class="ttl"><span class="en">SIMULATION</span><h2>30秒で分かる<span class="mk">売却かんたん診断</span></h2><p>個人情報の入力なしで使えます。</p></div>
@@ -712,15 +831,15 @@ footer .cp{grid-column:1/-1;font-size:12px;opacity:.7;border-top:1px solid rgba(
     <div class="ttl"><span class="en">REASON</span><h2>OLD wideが<span class="mk">選ばれる理由</span></h2></div>
     <div class="rs">
       <div class="r">
-        <div class="ri"><svg viewBox="0 0 120 90"><circle cx="60" cy="32" r="16" fill="#fff" stroke="#16362a" stroke-width="3"/><path d="M30 86 Q30 54 60 54 Q90 54 90 86" fill="#078d3b" stroke="#16362a" stroke-width="3"/><path d="M54 56 L60 70 L66 56" fill="#fff" stroke="#16362a" stroke-width="2"/></svg></div>
+        <div class="ri"><svg viewBox="0 0 120 90"><circle cx="60" cy="32" r="16" fill="#fff" stroke="#141311" stroke-width="3"/><path d="M30 86 Q30 54 60 54 Q90 54 90 86" fill="#141311" stroke="#141311" stroke-width="3"/><path d="M54 56 L60 70 L66 56" fill="#fff" stroke="#141311" stroke-width="2"/></svg></div>
         <div><span class="no">理由 1</span><h3>最初から最後まで、同じ担当者が責任を持ちます</h3><p>大手の会社では、査定する人と販売する人が変わることがよくあります。OLD wideでは最初にご相談を受けた担当者（代表の古財または佐伯）が引渡しまでずっと窓口になるので、お話しいただいたことを何度も説明し直す必要がありません。</p></div>
       </div>
       <div class="r">
-        <div class="ri"><svg viewBox="0 0 120 90"><rect x="34" y="10" width="52" height="70" rx="4" fill="#fff" stroke="#16362a" stroke-width="3"/><path d="M44 26 H76 M44 36 H76 M44 46 H66" stroke="#078d3b" stroke-width="3"/><circle cx="72" cy="64" r="10" fill="none" stroke="#ef7d1a" stroke-width="3"/></svg></div>
+        <div class="ri"><svg viewBox="0 0 120 90"><rect x="34" y="10" width="52" height="70" rx="4" fill="#fff" stroke="#141311" stroke-width="3"/><path d="M44 26 H76 M44 36 H76 M44 46 H66" stroke="#141311" stroke-width="3"/><circle cx="72" cy="64" r="10" fill="none" stroke="#8a6f3a" stroke-width="3"/></svg></div>
         <div><span class="no">理由 2</span><h3>査定額の理由を、きちんと書面でお渡しします</h3><p>近くで実際に売れた事例、土地の値段の動き、建物の状態などをまとめた査定報告書をお作りします。「なぜこの価格なのか」が分かるので、他社の査定と比べて納得してから決められます。</p></div>
       </div>
       <div class="r">
-        <div class="ri"><svg viewBox="0 0 120 90"><path d="M16 50 L36 34 L56 50 V78 H16Z" fill="#fff" stroke="#16362a" stroke-width="3" stroke-linejoin="round"/><path d="M64 50 L84 34 L104 50 V78 H64Z" fill="#eaf6ee" stroke="#16362a" stroke-width="3" stroke-linejoin="round"/><path d="M48 22 Q60 10 72 22" fill="none" stroke="#ef7d1a" stroke-width="3"/><path d="M68 18 L72 22 L67 25" fill="none" stroke="#ef7d1a" stroke-width="3"/></svg></div>
+        <div class="ri"><svg viewBox="0 0 120 90"><path d="M16 50 L36 34 L56 50 V78 H16Z" fill="#fff" stroke="#141311" stroke-width="3" stroke-linejoin="round"/><path d="M64 50 L84 34 L104 50 V78 H64Z" fill="#ece6da" stroke="#141311" stroke-width="3" stroke-linejoin="round"/><path d="M48 22 Q60 10 72 22" fill="none" stroke="#8a6f3a" stroke-width="3"/><path d="M68 18 L72 22 L67 25" fill="none" stroke="#8a6f3a" stroke-width="3"/></svg></div>
         <div><span class="no">理由 3</span><h3>売ったあとの住まい探しも、まとめてお任せ</h3><p>OLD wideは売買も賃貸も扱っています。今の家を売りながら、次に住む家の購入や賃貸のお部屋探しも同時に進められるので、引越しの段取りがぐっと楽になります。</p></div>
       </div>
     </div>
@@ -830,7 +949,7 @@ footer .cp{grid-column:1/-1;font-size:12px;opacity:.7;border-top:1px solid rgba(
           <small>お電話でのご相談</small>
           <a href="tel:0927914516" style="text-decoration:none"><b class="tnum">092-791-4516</b></a>
           <small>受付時間 10:00〜18:00（日曜定休）</small>
-          <a class="btn btn-line" href="https://line.me/R/ti/p/@927bbokx" target="_blank" rel="noopener">LINEで相談する</a>
+          <a class="btn btn-line" href="https://line.me/R/ti/p/@589mlcuy" target="_blank" rel="noopener">LINEで相談する</a>
         </div>
       </div>
       <form class="qf" id="satei" name="satei" method="POST" novalidate data-type="" data-ward="">
@@ -942,13 +1061,13 @@ footer .cp{grid-column:1/-1;font-size:12px;opacity:.7;border-top:1px solid rgba(
     <div class="lk">
       <a href="baikyaku-toushi.html">投資用マンションの売却</a><a href="baikyaku-mansion.html">マンションの売却</a><a href="baikyaku-kodate.html">一戸建ての売却</a><a href="baikyaku-tochi.html">土地の売却</a>
       <a href="fukuoka-chuo.html">中央区</a><a href="fukuoka-hakata.html">博多区</a><a href="fukuoka-minami.html">南区</a><a href="fukuoka-higashi.html">東区</a><a href="fukuoka-nishi.html">西区</a><a href="fukuoka-jonan.html">城南区</a><a href="fukuoka-sawara.html">早良区</a>
-      <a href="blog.html">コラム</a><a href="index.html#company">会社概要</a><a href="privacy.html">個人情報の取り扱い</a><a href="https://www.instagram.com/oldwide.inc/" target="_blank" rel="noopener">Instagram</a><a href="https://line.me/R/ti/p/@927bbokx" target="_blank" rel="noopener">LINE</a>
+      <a href="blog.html">コラム</a><a href="index.html#company">会社概要</a><a href="privacy.html">個人情報の取り扱い</a><a href="https://www.instagram.com/oldwide.inc/" target="_blank" rel="noopener">Instagram</a><a href="https://line.me/R/ti/p/@589mlcuy" target="_blank" rel="noopener">LINE</a>
     </div>
     <p class="cp">© 株式会社OLD wide</p>
   </div>
 </footer>
-<div class="float"><a class="l" href="https://line.me/R/ti/p/@927bbokx" target="_blank" rel="noopener">売買の<br>LINE</a><a class="s" href="#satei-sec">無料<br>査定</a></div>
-<div class="mbar"><a class="t" href="tel:0927914516">電話する</a><a class="l" href="https://line.me/R/ti/p/@927bbokx" target="_blank" rel="noopener">売買LINE</a><a class="s" href="#satei-sec">無料査定</a></div>
+<div class="float"><a class="l" href="https://line.me/R/ti/p/@589mlcuy" target="_blank" rel="noopener">売買の<br>LINE</a><a class="s" href="#satei-sec">無料<br>査定</a></div>
+<div class="mbar"><a class="t" href="tel:0927914516">電話する</a><a class="l" href="https://line.me/R/ti/p/@589mlcuy" target="_blank" rel="noopener">売買LINE</a><a class="s" href="#satei-sec">無料査定</a></div>
 <script>/* ===== 設定（公開時に入力） ===== */
 var OW = {
   GAS_URL: "https://script.google.com/macros/s/AKfycbxpHboe2VHFm-cJUhgY4Jk3UVwmwkZZiU24eAUD8fhVGN6Q6jtRZ4ZAKe9HeOLCxBIl/exec",          // Apps Scriptの「ウェブアプリURL」を貼る
@@ -989,7 +1108,7 @@ var OW = {
     try{if(window.gtag&&ev!=='pv')gtag('event',ev,{source:OWS.s,item:x||''})}catch(e){}
     if(!OW.GAS_URL)return;
     try{
-      var b=new URLSearchParams({a:'ev',ev:ev,s:OWS.s,lp:OWS.lp,sid:OWS.sid,page:location.pathname.split('/').pop()||'index.html',dev:/Mobi|Android|iPhone/.test(navigator.userAgent)?'スマホ':'PC',x:x||''});
+      var b=new URLSearchParams({a:'ev',ev:ev,s:OWS.s,lp:OWS.lp,vid:OWS.sid,page:location.pathname.split('/').pop()||'index.html',dev:/Mobi|Android|iPhone/.test(navigator.userAgent)?'スマホ':'PC',x:x||''});
       fetch(OW.GAS_URL+'?'+b,{mode:'no-cors',credentials:'omit',keepalive:true}).catch(function(){});
     }catch(e){}
   };
@@ -1004,7 +1123,7 @@ var OW = {
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
     if(/oaMessage/.test(h)){var t='';try{t=decodeURIComponent(h.split('/?')[1]||'').split('\n')[0]}catch(x){}owLog(/353pqrxu/.test(h)?'line_rent':'line_q',t)}
-    else if(/@927bbokx/.test(h))owLog('line_sale');
+    else if(/@589mlcuy/.test(h))owLog('line_sale');
     else if(/@353pqrxu/.test(h))owLog('line_rent');
     else if(/^tel:/.test(h))owLog('tel');
     else if(/suumo\.jp|athome\.co\.jp/.test(h))owLog('portal_out');
@@ -1016,7 +1135,7 @@ var OW = {
     var rent=/chintai/.test(location.pathname);
     var d=document.createElement('div');d.className='owwc';
     d.innerHTML='<div class="wrap"><p><b>'+nm+'をご覧の方へ</b>　福岡市中央区天神の「福岡不動産wide（株式会社OLD wide）」です。宅地建物取引業 福岡県知事（1）第020038号。掲載物件のご質問・内見のご相談は、LINEで気軽にどうぞ。</p><div class="owwc-b">'+
-      (rent?'':'<a class="btn btn-line" href="https://line.me/R/ti/p/@927bbokx" target="_blank" rel="noopener">売買のLINEで質問</a>')+
+      (rent?'':'<a class="btn btn-line" href="https://line.me/R/ti/p/@589mlcuy" target="_blank" rel="noopener">売買のLINEで質問</a>')+
       '<a class="btn btn-line" href="https://line.me/R/ti/p/@353pqrxu" target="_blank" rel="noopener">賃貸のLINEで質問</a></div><button type="button" aria-label="閉じる">×</button></div>';
     d.querySelector('button').onclick=function(){d.remove();try{sessionStorage.setItem('ow_wc_x','1')}catch(e){}};
     document.body.insertBefore(d,document.body.firstChild);
@@ -1131,7 +1250,7 @@ var OW = {
           '<div class="lb"><h3>'+esc(x.name)+'</h3><p class="lpr">'+price+(x.yield?'<span class="ly">利回り '+esc(x.yield)+'%</span>':'')+'</p>'+
           '<p class="la">'+esc(x.addr)+(x.access?'<br>'+esc(x.access):'')+'</p>'+(sp?'<p class="ls">'+esc(sp)+'</p>':'')+(x.note?'<p class="ln">'+esc(x.note)+'</p>':'')+
           '<p class="ld">取引態様：'+esc(x.deal||'媒介')+'｜情報確認日 '+esc(x.checked)+'｜次回更新予定 '+esc(x.next)+'</p>'+
-          '<button type="button" class="btn btn-o lbtn" data-lid="'+esc(x.id)+'" data-lname="'+esc(x.name)+'">詳しい資料をもらう（無料）</button>'+(x.masked?'':'<a class="btn btn-line lbtn lline" href="https://line.me/R/oaMessage/@927bbokx/?'+encodeURIComponent('【物件のお問い合わせ】'+x.name+'（'+Number(x.price).toLocaleString()+'万円）\nこの物件について聞きたいです。')+'" target="_blank" rel="noopener">LINEで気軽に質問する</a>')+'</div></article>'};
+          '<button type="button" class="btn btn-o lbtn" data-lid="'+esc(x.id)+'" data-lname="'+esc(x.name)+'">詳しい資料をもらう（無料）</button>'+(x.masked?'':'<a class="btn btn-line lbtn lline" href="https://line.me/R/oaMessage/@589mlcuy/?'+encodeURIComponent('【物件のお問い合わせ】'+x.name+'（'+Number(x.price).toLocaleString()+'万円）\nこの物件について聞きたいです。')+'" target="_blank" rel="noopener">LINEで気軽に質問する</a>')+'</div></article>'};
       var draw=function(t){var arr=L.filter(function(x){return t==='all'||x.type===t});lg.innerHTML=(lim?arr.slice(0,lim):arr).map(cardOf).join('')||'<p class="note">この種類の物件は、ただいま掲載がありません。</p>'};
       var tb=document.getElementById('ltabs');
       if(tb){var have=TABS.filter(function(t){return t[0]==='all'||L.some(function(x){return x.type===t[0]})});
@@ -1188,7 +1307,7 @@ var OW = {
     var r=score>=3?['「買取」が向いていそうです','不動産会社が直接買い取るので、早ければ数週間で現金化できます。近所に知られにくく、片付けや修理もそのままでOKです。価格は仲介より低めになるため、複数の買取会社の金額を比べてご提案します。']:
           score<=-2?['「仲介」が向いていそうです','買主を広く探すので、時間はかかりますが高く売れる可能性があります。売れるまでの目安は3〜6か月です。まずは今の相場を知ることから始めましょう。']:
           ['「仲介」と「買取」の両方を比べるのがおすすめです','両方の金額と売れるまでの期間を並べて比べると、納得して選べます。OLD wideでは無料査定で両方の目安をお出しします。'];
-    h.innerHTML='<p class="sqt">'+r[0]+'</p><p class="sres">'+r[1]+'</p><a class="btn btn-o" href="#satei-sec">無料で両方の金額を調べる</a><a class="btn btn-line" style="margin-top:8px" target="_blank" rel="noopener" href="https://line.me/R/oaMessage/@927bbokx/?'+encodeURIComponent('【売り方診断の結果】'+r[0]+'\nこの結果について相談したいです。')+'">この結果をLINEで相談する</a><button type="button" class="sre">もう一度</button>';
+    h.innerHTML='<p class="sqt">'+r[0]+'</p><p class="sres">'+r[1]+'</p><a class="btn btn-o" href="#satei-sec">無料で両方の金額を調べる</a><a class="btn btn-line" style="margin-top:8px" target="_blank" rel="noopener" href="https://line.me/R/oaMessage/@589mlcuy/?'+encodeURIComponent('【売り方診断の結果】'+r[0]+'\nこの結果について相談したいです。')+'">この結果をLINEで相談する</a><button type="button" class="sre">もう一度</button>';
     h.querySelector('.sre').onclick=function(){i=0;score=0;draw()}}
   draw();
 })();
