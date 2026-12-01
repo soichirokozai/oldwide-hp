@@ -616,6 +616,29 @@ footer a{color:#ddd6c9}
 .fh-r{position:relative;min-height:440px;overflow:hidden;background:#2a2723}
 .fh-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
 @media (max-width:900px){.fh{grid-template-columns:minmax(0,1fr)}.fh-l{min-height:0;padding:36px 20px 40px;gap:20px}.fh-r{min-height:clamp(240px,42vw,400px);order:-1}.fh-nav a{min-height:68px}.fh-nav b{font-size:20px}}
+
+/* ===== 3問のかんたん査定 ===== */
+.qk{scroll-margin-top:76px;background:var(--paper);border-bottom:1px solid var(--line);padding:clamp(40px,6vw,72px) 0}
+.qk-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:start}
+.qk-h .en{font-family:var(--f-en);font-style:italic;font-size:22px;color:var(--orange-d);letter-spacing:.06em}
+.qk-h h2{font-weight:400;font-size:clamp(22px,2.6vw,32px);line-height:1.7;letter-spacing:.1em;margin:10px 0 14px}
+.qk-h p{margin:0;color:var(--sub);font-size:14px}
+.qk-h ul{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--text)}
+.qk-h li::before{content:"—";margin-right:6px;color:var(--orange-d)}
+.qk-s{border-top:1px solid var(--ink);padding:16px 0 18px}
+.qk-s>p{margin:0 0 10px;font-size:14px;letter-spacing:.1em;display:flex;align-items:center;gap:10px}
+.qk-s>p b{font-weight:500;font-size:13px;line-height:22px;width:22px;height:22px;text-align:center;border:1px solid var(--ink);display:inline-block}
+.qk-o{display:flex;flex-wrap:wrap;gap:8px}
+.qk-o button{appearance:none;border:1px solid #8f887b;background:#fff;color:var(--ink);font:inherit;font-size:15px;letter-spacing:.06em;padding:11px 16px;min-height:46px;cursor:pointer;border-radius:0}
+.qk-o button:hover{border-color:var(--ink)}
+.qk-o button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.qk-go{border-top:1px solid var(--ink);padding-top:20px;display:grid;gap:12px}
+.qk-go .btn{width:100%;text-align:center;box-sizing:border-box}
+.qk-go .btn[aria-disabled="true"]{background:#c9c4b9;pointer-events:none}
+.qk-sum{margin:0;font-size:14px;color:var(--sub)}
+.qk-alt{font-size:14px;text-align:center}
+.qk-go small{font-size:12px;color:var(--sub);text-align:center}
+@media (max-width:820px){.qk-in{grid-template-columns:minmax(0,1fr)}.qk-o button{flex:1 1 auto}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "株式会社OLD wide", "alternateName": ["OLD wide", "福岡不動産wide", "福岡不動産ワイド"], "url": "https://www.oldwide.jp/", "telephone": "+81-92-791-4516", "faxNumber": "+81-92-791-4517", "address": {"@type": "PostalAddress", "postalCode": "810-0011", "addressRegion": "福岡県", "addressLocality": "福岡市中央区", "streetAddress": "高砂1丁目1-25 ニューガイアオフィス天神", "addressCountry": "JP"}, "geo": {"@type": "GeoCoordinates", "latitude": 33.581964, "longitude": 130.4056}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:00", "closes": "18:00"}], "areaServed": [{"@type": "City", "name": "福岡市"}], "founder": {"@type": "Person", "name": "古財 宗一郎"}, "sameAs": ["https://www.instagram.com/oldwide.inc/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "査定をお願いしたら、必ず売らないといけませんか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ、売らなくても大丈夫です。査定は無料で、結果を見てお断りいただいても費用はかかりません。"}}, {"@type": "Question", "name": "しつこく営業の電話がかかってきませんか？", "acceptedAnswer": {"@type": "Answer", "text": "ご希望しない連絡はいたしません。「メールのみ」を選んでいただければ、結果はメールだけでお送りします。"}}, {"@type": "Question", "name": "本当に1〜3日で結果が出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "机上査定（資料による査定）なら、最短1日、遅くとも3営業日以内にお知らせします。お部屋や建物を実際に見る訪問査定をご希望の場合は、日程を調整してから結果をお伝えします。"}}, {"@type": "Question", "name": "近所や入居者に知られずに売れますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。広告を出さずに、購入を希望している方や不動産会社にだけご紹介する方法があります。"}}, {"@type": "Question", "name": "住みながら売ることはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。内覧の日時はご都合に合わせて調整します。住み替えの場合は、引越しと引渡しの時期を合わせて計画します。"}}, {"@type": "Question", "name": "相続の手続きが終わっていなくても相談できますか？", "acceptedAnswer": {"@type": "Answer", "text": "ご相談いただけます。売るためには相続登記（名義の変更）が必要です。2024年4月から相続登記は義務になりました。司法書士と連携して、手続きの順番からご案内します。"}}]}</script>
@@ -637,13 +660,34 @@ footer a{color:#ddd6c9}
     <h1>売る。買う。借りる。<br>福岡の住まいを、<br>ひとつの窓口で。</h1>
     <p class="fh-lead">ご用件をお選びください。担当者が直接お返事します。</p>
     <nav class="fh-nav" aria-label="ご用件">
-      <a href="#satei-sec"><span><b>売りたい</b><small>うちはいくら？ 無料査定・最短1日</small></span><i aria-hidden="true">→</i></a>
+      <a href="#quick"><span><b>売りたい</b><small>3つ選ぶだけ・無料査定・最短1日</small></span><i aria-hidden="true">→</i></a>
       <a href="bukken.html"><span><b>買いたい</b><small>販売中の物件を写真で見る</small></span><i aria-hidden="true">→</i></a>
       <a href="chintai.html"><span><b>借りたい</b><small>募集中のお部屋を写真で見る</small></span><i aria-hidden="true">→</i></a>
     </nav>
     <div class="fh-meta"><span>査定無料</span><span>しつこい営業なし</span><span>秘密厳守</span><span>福岡県知事（1）第020038号</span></div>
   </div>
   <div class="fh-r"><img src="img/hero-f.jpg" alt="夕景の見えるリビングのイメージ" width="1920" height="1080" fetchpriority="high"></div>
+</section>
+<section class="qk" id="quick" aria-labelledby="qk-t">
+  <div class="wrap qk-in">
+    <div class="qk-h">
+      <span class="en">Quick Check</span>
+      <h2 id="qk-t">3つ選ぶだけ。<br>いくらで売れそうか、<br>LINEでお返しします。</h2>
+      <p>お名前も電話番号もいりません。代表の古財が、近くで実際に売れた事例をもとにお返事します。</p>
+      <ul><li>査定無料</li><li>最短1日</li><li>しつこい営業なし</li><li>秘密厳守</li></ul>
+    </div>
+    <div class="qk-b">
+      <div class="qk-s" data-k="エリア"><p><b>1</b>物件のエリア</p><div class="qk-o"><button type="button">中央区</button><button type="button">博多区</button><button type="button">南区</button><button type="button">東区</button><button type="button">早良区</button><button type="button">西区</button><button type="button">城南区</button><button type="button">福岡市以外</button></div></div>
+      <div class="qk-s" data-k="種類"><p><b>2</b>物件の種類</p><div class="qk-o"><button type="button">マンション</button><button type="button">一戸建て</button><button type="button">土地</button><button type="button">投資用マンション</button><button type="button">一棟・その他</button></div></div>
+      <div class="qk-s" data-k="時期"><p><b>3</b>売却の時期</p><div class="qk-o"><button type="button">すぐにでも</button><button type="button">3か月以内</button><button type="button">半年〜1年</button><button type="button">価格だけ知りたい</button></div></div>
+      <div class="qk-go">
+        <p class="qk-sum" id="qk-sum" aria-live="polite">3つ選ぶと、ボタンが押せるようになります。</p>
+        <a class="btn btn-line" id="qk-line" href="https://line.me/R/ti/p/@589mlcuy" target="_blank" rel="noopener" aria-disabled="true">LINEで結果を受け取る</a>
+        <small>LINEが開きます。そのまま「送信」を押すだけで届きます。</small>
+        <a class="qk-alt" id="qk-alt" href="#satei-sec">メール・電話で受け取りたい方はこちら</a>
+      </div>
+    </div>
+  </div>
 </section>
 <section class="sec" id="listings-sec" hidden>
   <div class="wrap">
@@ -1119,6 +1163,34 @@ var OW = {
       if(!b.querySelector('.noimg')){var s=document.createElement('span');s.className='noimg';s.innerHTML='写真は<br>LINEでお送りします';b.insertBefore(s,b.firstChild)}}
     document.addEventListener('load',function(e){var t=e.target;if(t.tagName==='IMG'&&t.closest&&t.closest('.lph')&&t.naturalWidth<=160&&t.naturalHeight<=160)bad(t)},true);
     document.addEventListener('error',function(e){var t=e.target;if(t.tagName==='IMG'&&t.closest&&t.closest('.lph'))bad(t)},true);
+  })();
+
+  // 3問のかんたん査定
+  (function(){
+    var box=document.getElementById('quick');if(!box)return;
+    var ans={},keys=['エリア','種類','時期'],go=document.getElementById('qk-line'),sum=document.getElementById('qk-sum'),started=false;
+    box.addEventListener('click',function(e){
+      var b=e.target.closest&&e.target.closest('.qk-o button');if(!b)return;
+      var s=b.closest('.qk-s'),k=s.getAttribute('data-k');
+      [].forEach.call(s.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      ans[k]=b.textContent;
+      if(!started){started=true;owLog('quick_start',b.textContent)}
+      var left=keys.filter(function(x){return !ans[x]}).length;
+      if(left){sum.textContent='あと'+left+'つ選んでください。';return}
+      var t='【かんたん査定】\nエリア：'+ans['エリア']+'\n種類：'+ans['種類']+'\n時期：'+ans['時期'];
+      go.href='https://line.me/R/oaMessage/%40589mlcuy/?'+encodeURIComponent(t);
+      go.setAttribute('aria-disabled','false');
+      sum.textContent=ans['エリア']+'／'+ans['種類']+'／'+ans['時期']+'　で受け付けます。';
+      owLog('quick_done',ans['エリア']+'/'+ans['種類']+'/'+ans['時期']);
+    });
+    document.getElementById('qk-alt').addEventListener('click',function(){
+      try{
+        var w=document.getElementById('ward');if(w&&ans['エリア'])[].forEach.call(w.options,function(o){if(o.text==='福岡市'+ans['エリア'])w.value=o.value||o.text});
+        var m={'マンション':'t2','一戸建て':'t3','土地':'t4','投資用マンション':'t1','一棟・その他':'t5'}[ans['種類']],r=m&&document.getElementById(m);
+        if(r){r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}))}
+      }catch(x){}
+      owLog('quick_form');
+    });
   })();
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
